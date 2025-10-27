@@ -1,0 +1,271 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: rgb(255, 255, 255);
+  padding: 2rem 6rem;
+}
+
+.logo h1 {
+  font-family: "Playfair Display", serif; /* Font elegan */
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.logo p {
+  font-size: 10px;
+  letter-spacing: 1px;
+  margin: 0;
+  color: #555;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  margin-left: 30px;
+  font-size: 14px;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 100%;
+  height: 2px;
+  background-color: black;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  transform: scaleX(1);
+}
+
+.hero {
+  padding: 80px 100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: space-between;
+}
+
+.hero-text {
+  max-width: 600px; 
+  margin-left: 50px; 
+  
+}
+
+.hero-text h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 60px;
+  font-weight: 600; 
+  line-height: 1; 
+  color: #111; 
+  margin-bottom: 45px; 
+}
+
+.hero-text p {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  max-width: 500px;
+}
+
+/* Tombol dan link */
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+.btn {
+  background-color: #e7dfc6;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 24px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.btn:hover {
+  background-color: #d8ceb2;
+  transform: translateY(8px);
+}
+
+.link {
+  color: #333;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s ease;
+}
+
+.link:hover {
+  border-color: #333;
+}
+
+
+.prices-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 420px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.prices-card:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+
+.prices-card h2 {
+  font-size: 32px;
+  margin: 0;
+  color: #000;
+}
+
+.prices-card p {
+  font-size: 14px;
+  color: #555;
+  margin: 0;
+}
+
+
+.container {
+  display: grid; 
+  grid-template-areas:
+    "besar atas"
+    "besar bawah";
+  grid-template-columns: fr 1fr;
+  grid-template-rows: 1fr 1fr;
+
+  width: 100%;
+  max-height: 500px;
+  gap: 10px;
+  justify-content: center;
+}
+.container .kartu-besar {
+  grid-area: besar;
+  overflow: hidden;
+}
+.container .kartu-atas {
+  grid-area: atas;
+  overflow: hidden;
+}
+.container .kartu-bawah {
+  grid-area: bawah;
+  overflow: hidden;
+}
+.image-hero {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background-position: center;
+  background-size: cover;
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.kartu-besar,
+.kartu-atas,
+.kartu-bawah {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+/* Efek hover pada kartu */
+.kartu-besar:hover,
+.kartu-atas:hover,
+.kartu-bawah:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+.image-hero {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.kartu-besar:hover .image-hero,
+.kartu-atas:hover .image-hero,
+.kartu-bawah:hover .image-hero {
+  transform: scale(1.05);
+}
+
+.info {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  right: 10px;
+  background-color: white;
+  border-radius: 15px;
+  padding: 8px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  gap: 5px;
+  transform: translateY(50px);
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.kartu-besar:hover .info,
+.kartu-atas:hover .info,
+.kartu-bawah:hover .info {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.info h4 {
+  font-size: 15px;
+  font-weight: 650;
+  margin: 0;
+}
+
+.info p {
+  font-size: 13px;
+  color: gray;
+  margin: 0 10px;
+  flex: 1;
+}
+
+.info span {
+  font-size: 14px;
+  font-weight: 600;
+}
